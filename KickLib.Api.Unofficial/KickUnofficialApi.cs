@@ -19,6 +19,7 @@ namespace KickLib.Api.Unofficial
         public Messages Messages { get; }
         public Users Users { get; }
         public Videos Videos { get; }
+        public Drops Drops { get; }
 
         public KickUnofficialApi(IApiCaller client = null, ILogger logger = null)
         {
@@ -33,6 +34,7 @@ namespace KickLib.Api.Unofficial
             Messages = new Messages(client, logger);
             Users = new Users(client, logger);
             Videos = new Videos(client, logger);
+            Drops = new Drops(client, logger);
 
             _client = client;
         }

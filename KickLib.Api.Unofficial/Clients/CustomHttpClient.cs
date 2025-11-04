@@ -1,4 +1,5 @@
-﻿using System.Text;
+﻿using System.Net;
+using System.Text;
 using KickLib.Api.Unofficial.Interfaces;
 using KickLib.Api.Unofficial.Models;
 

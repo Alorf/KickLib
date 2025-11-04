@@ -13,6 +13,7 @@ namespace KickLib.Api.Unofficial.Interfaces
         Messages Messages { get; }
         Users Users { get; }
         Videos Videos { get; }
+        Drops Drops { get; }
 
         Task AuthenticateAsync(AuthenticationSettings authenticationSettings);
     }

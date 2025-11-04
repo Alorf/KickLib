@@ -7,6 +7,7 @@
     
         V1Internal,
         // Some endpoints don't have /v1/ in the path
-        None
+        None,
+        Web
     }
 }
